@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-25um41so\main.py", line 25, in <module>
+    spbee(word, chubatbuoc, ds)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-25um41so\main.py", line 14, in spbee
+    if set(c) == tap_hop_a:
+                 ^^^^^^^^^
+NameError: name 'tap_hop_a' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8_gwfp34\main.py", line 25, in <module>
+    spbee(word, chubatbuoc, ds)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8_gwfp34\main.py", line 14, in spbee
+    if set(c) == tap_hop_a:
+                 ^^^^^^^^^
+NameError: name 'tap_hop_a' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bthave5h\main.py", line 25, in <module>
+    spbee(word, chubatbuoc, ds)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bthave5h\main.py", line 14, in spbee
+    if set(c) == tap_hop_a:
+                 ^^^^^^^^^
+NameError: name 'tap_hop_a' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gmahhodn\main.py", line 25, in <module>
+    spbee(word, chubatbuoc, ds)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gmahhodn\main.py", line 14, in spbee
+    if set(c) == tap_hop_a:
+                 ^^^^^^^^^
+NameError: name 'tap_hop_a' is not defined

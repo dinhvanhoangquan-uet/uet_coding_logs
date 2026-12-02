@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-35rbido7\main.py", line 24, in <module>
+    print(total)
+          ^^^^^
+NameError: name 'total' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-87q269dw\main.py", line 24, in <module>
+    print(total)
+          ^^^^^
+NameError: name 'total' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-a23lqfpc\main.py", line 24, in <module>
+    print(total)
+          ^^^^^
+NameError: name 'total' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6ayjkcyy\main.py", line 24, in <module>
+    print(total)
+          ^^^^^
+NameError: name 'total' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-oc0r6v6p\main.py", line 24, in <module>
+    print(total)
+          ^^^^^
+NameError: name 'total' is not defined

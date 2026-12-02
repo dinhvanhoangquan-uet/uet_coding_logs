@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bl9i9p1b\main.py", line 1
+    def spbee()
+               ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-o3l_dypg\main.py", line 1
+    def spbee()
+               ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ibskzhk8\main.py", line 1
+    def spbee()
+               ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qdf6oc6x\main.py", line 1
+    def spbee()
+               ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ii9qmlx4\main.py", line 1
+    def spbee()
+               ^
+SyntaxError: expected ':'

@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-elpkokbe\main.py", line 12, in <module>
+    n = int(input)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'builtin_function_or_method'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6kpqymkq\main.py", line 12, in <module>
+    n = int(input)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'builtin_function_or_method'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-yxv6uqp6\main.py", line 12, in <module>
+    n = int(input)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'builtin_function_or_method'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8auayzdi\main.py", line 12, in <module>
+    n = int(input)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'builtin_function_or_method'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wmhe1t0x\main.py", line 12, in <module>
+    n = int(input)
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'builtin_function_or_method'

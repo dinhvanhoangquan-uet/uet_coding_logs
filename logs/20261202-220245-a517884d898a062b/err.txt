@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-tjko9t8h\main.py", line 17, in <module>
+    n = int(input())
+ValueError: invalid literal for int() with base 10: 'ACDLORT'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9iasujra\main.py", line 17, in <module>
+    n = int(input())
+ValueError: invalid literal for int() with base 10: 'acdlort'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wbv39kqh\main.py", line 17, in <module>
+    n = int(input())
+ValueError: invalid literal for int() with base 10: 'ABCDEFG'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-43xgj91j\main.py", line 17, in <module>
+    n = int(input())
+ValueError: invalid literal for int() with base 10: 'ABCDEFG'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zct8c2c7\main.py", line 17, in <module>
+    n = int(input())
+ValueError: invalid literal for int() with base 10: 'ACDLORT'

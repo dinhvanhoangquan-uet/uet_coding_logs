@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cj59le8b\main.py", line 4
+    if a[i] =
+            ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nb6_efos\main.py", line 4
+    if a[i] =
+            ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gjy246e6\main.py", line 4
+    if a[i] =
+            ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3j3uckyj\main.py", line 4
+    if a[i] =
+            ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pl9rd0gd\main.py", line 4
+    if a[i] =
+            ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pqckpowb\main.py", line 4
+    if a[i] =
+            ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mctv6n13\main.py", line 4
+    if a[i] =
+            ^
+SyntaxError: invalid syntax

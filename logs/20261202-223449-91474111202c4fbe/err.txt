@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-i6dkcba8\main.py", line 7
+    print(f"{goc} 0"
+         ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-l_oiomwe\main.py", line 7
+    print(f"{goc} 0"
+         ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qr7cp_qm\main.py", line 7
+    print(f"{goc} 0"
+         ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-a1901gfd\main.py", line 7
+    print(f"{goc} 0"
+         ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7g7b_vmm\main.py", line 7
+    print(f"{goc} 0"
+         ^
+SyntaxError: '(' was never closed
