@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-y_o06u68\main.py", line 8, in <module>
+    if a1[i] == b1[j]:
+       ~~^^^
+TypeError: 'set' object is not subscriptable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2la78l6m\main.py", line 8, in <module>
+    if a1[i] == b1[j]:
+       ~~^^^
+TypeError: 'set' object is not subscriptable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-m_kyzk2j\main.py", line 8, in <module>
+    if a1[i] == b1[j]:
+       ~~^^^
+TypeError: 'set' object is not subscriptable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ju5xh1bi\main.py", line 8, in <module>
+    if a1[i] == b1[j]:
+       ~~^^^
+TypeError: 'set' object is not subscriptable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wgldgog7\main.py", line 2, in <module>
+    b = list(map(int, input().split()))
+                      ~~~~~^^
+EOFError: EOF when reading a line

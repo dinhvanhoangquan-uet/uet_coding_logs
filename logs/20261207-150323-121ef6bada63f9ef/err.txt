@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4a1ivbb8\main.py", line 6
+    d[ds[]] = i + 1
+      ^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vr0ru7v9\main.py", line 6
+    d[ds[]] = i + 1
+      ^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9yipnsf6\main.py", line 6
+    d[ds[]] = i + 1
+      ^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_bvfbe82\main.py", line 6
+    d[ds[]] = i + 1
+      ^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cf9bwud9\main.py", line 6
+    d[ds[]] = i + 1
+      ^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

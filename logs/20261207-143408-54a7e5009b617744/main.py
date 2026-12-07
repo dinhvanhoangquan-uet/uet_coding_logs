@@ -1,0 +1,8 @@
+a = list(map(int, input().split()))
+b = list(map(int, input().split()))
+ds = []
+for i in range(len(a)):
+  for j in range(len(b)):
+    if a[i] == b[j]:
+      ds.append(a[i])
+print(ds)

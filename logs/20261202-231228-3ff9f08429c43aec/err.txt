@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zcsk1zpe\main.py", line 7
+    for char_a, char_b in zip(a, b)
+                                   ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cbrguu86\main.py", line 7
+    for char_a, char_b in zip(a, b)
+                                   ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4_jssyly\main.py", line 7
+    for char_a, char_b in zip(a, b)
+                                   ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-o2gh19gm\main.py", line 7
+    for char_a, char_b in zip(a, b)
+                                   ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-269swj7e\main.py", line 7
+    for char_a, char_b in zip(a, b)
+                                   ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-z5d1suia\main.py", line 7
+    for char_a, char_b in zip(a, b)
+                                   ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_ug1hc1f\main.py", line 7
+    for char_a, char_b in zip(a, b)
+                                   ^
+SyntaxError: expected ':'

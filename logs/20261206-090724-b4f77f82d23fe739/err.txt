@@ -1,0 +1,20 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-iva5b4vd\main.py", line 1, in <module>
+    a = list(map(int, input()))
+ValueError: invalid literal for int() with base 10: ' '
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-sb3hg32u\main.py", line 1, in <module>
+    a = list(map(int, input()))
+ValueError: invalid literal for int() with base 10: ' '
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kf6gnjbb\main.py", line 1, in <module>
+    a = list(map(int, input()))
+ValueError: invalid literal for int() with base 10: ' '
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0pon__j2\main.py", line 1, in <module>
+    a = list(map(int, input()))
+ValueError: invalid literal for int() with base 10: ' '

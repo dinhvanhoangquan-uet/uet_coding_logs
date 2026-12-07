@@ -1,0 +1,6 @@
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-egqq2vks\main.py", line 3, in <module>
+    print(a[::k])
+          ~^^^^^
+ValueError: slice step cannot be zero

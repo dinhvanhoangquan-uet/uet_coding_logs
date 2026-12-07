@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-h4fnpwwl\main.py", line 2
+    print(set(a.split[]))
+              ^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-d1x95wx8\main.py", line 2
+    print(set(a.split[]))
+              ^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-f7x04jt0\main.py", line 2
+    print(set(a.split[]))
+              ^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-k9ayx6qi\main.py", line 2
+    print(set(a.split[]))
+              ^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-rqac_xog\main.py", line 2
+    print(set(a.split[]))
+              ^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

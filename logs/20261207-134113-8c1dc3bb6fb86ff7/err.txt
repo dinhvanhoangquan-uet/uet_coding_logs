@@ -1,0 +1,12 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-36cqcm29\main.py", line 10, in <module>
+    if kq[i][0] > kq[i+1][0]:
+       ~~^^^
+IndexError: list index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qlpuv373\main.py", line 10, in <module>
+    if kq[i][0] > kq[i+1][0]:
+       ~~^^^
+IndexError: list index out of range

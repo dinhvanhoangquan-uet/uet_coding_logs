@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-acyj6kqc\main.py", line 4, in <module>
+    key, value = item.split("",1)
+                 ~~~~~~~~~~^^^^^^
+ValueError: empty separator
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8q86m67x\main.py", line 4, in <module>
+    key, value = item.split("",1)
+                 ~~~~~~~~~~^^^^^^
+ValueError: empty separator
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6fkhrd8y\main.py", line 4, in <module>
+    key, value = item.split("",1)
+                 ~~~~~~~~~~^^^^^^
+ValueError: empty separator
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-z3w1ia06\main.py", line 4, in <module>
+    key, value = item.split("",1)
+                 ~~~~~~~~~~^^^^^^
+ValueError: empty separator
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-uvbwfjmv\main.py", line 4, in <module>
+    key, value = item.split("",1)
+                 ~~~~~~~~~~^^^^^^
+ValueError: empty separator
