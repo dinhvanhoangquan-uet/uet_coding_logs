@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-rq_zmmb2\main.py", line 10, in <module>
+    d[age] = tuoi
+             ^^^^
+NameError: name 'tuoi' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gr8ep5sa\main.py", line 10, in <module>
+    d[age] = tuoi
+             ^^^^
+NameError: name 'tuoi' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-to3qefq9\main.py", line 10, in <module>
+    d[age] = tuoi
+             ^^^^
+NameError: name 'tuoi' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-21pcdf1_\main.py", line 13, in <module>
+    print(f"Calculated age is negative ({tuoi})!")
+                                         ^^^^
+NameError: name 'tuoi' is not defined

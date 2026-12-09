@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-v1fd9_5y\main.py", line 7, in <module>
+    d[age] = d.get(age, 0) + 1
+                   ^^^
+NameError: name 'age' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9y9yud5x\main.py", line 7, in <module>
+    d[age] = d.get(age, 0) + 1
+                   ^^^
+NameError: name 'age' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_ecxsf82\main.py", line 7, in <module>
+    d[age] = d.get(age, 0) + 1
+                   ^^^
+NameError: name 'age' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jtspfucw\main.py", line 7, in <module>
+    d[age] = d.get(age, 0) + 1
+                   ^^^
+NameError: name 'age' is not defined

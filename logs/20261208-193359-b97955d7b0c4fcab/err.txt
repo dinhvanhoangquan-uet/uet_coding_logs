@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qop4thud\main.py", line 2, in <module>
+    for i in ds:
+             ^^
+NameError: name 'ds' is not defined. Did you mean: 's'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9mrtivzw\main.py", line 2, in <module>
+    for i in ds:
+             ^^
+NameError: name 'ds' is not defined. Did you mean: 's'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-woads0hq\main.py", line 2, in <module>
+    for i in ds:
+             ^^
+NameError: name 'ds' is not defined. Did you mean: 's'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8_lrbd58\main.py", line 2, in <module>
+    for i in ds:
+             ^^
+NameError: name 'ds' is not defined. Did you mean: 's'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9hwhdk8n\main.py", line 2, in <module>
+    for i in ds:
+             ^^
+NameError: name 'ds' is not defined. Did you mean: 's'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5enx9l7f\main.py", line 2, in <module>
+    for i in ds:
+             ^^
+NameError: name 'ds' is not defined. Did you mean: 's'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wl_fyfqt\main.py", line 2, in <module>
+    for i in ds:
+             ^^
+NameError: name 'ds' is not defined. Did you mean: 's'?

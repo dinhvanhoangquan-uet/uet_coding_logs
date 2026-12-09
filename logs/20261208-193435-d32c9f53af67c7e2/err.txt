@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-v357jdy5\main.py", line 2, in <module>
+    while i in s:
+          ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-rq27th8l\main.py", line 2, in <module>
+    while i in s:
+          ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-uhbphi9m\main.py", line 2, in <module>
+    while i in s:
+          ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-rutbz18g\main.py", line 2, in <module>
+    while i in s:
+          ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-92ghdfew\main.py", line 2, in <module>
+    while i in s:
+          ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9ob9fqz3\main.py", line 2, in <module>
+    while i in s:
+          ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qqjon2de\main.py", line 2, in <module>
+    while i in s:
+          ^
+NameError: name 'i' is not defined. Did you mean: 'id'?

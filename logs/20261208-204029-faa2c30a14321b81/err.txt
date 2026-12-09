@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vygoa_dn\main.py", line 9, in <module>
+    if tuoi > 0:
+       ^^^^
+NameError: name 'tuoi' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wz4k3h5j\main.py", line 9, in <module>
+    if tuoi > 0:
+       ^^^^
+NameError: name 'tuoi' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-v4bbm246\main.py", line 9, in <module>
+    if tuoi > 0:
+       ^^^^
+NameError: name 'tuoi' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-h0jaigsq\main.py", line 9, in <module>
+    if tuoi > 0:
+       ^^^^
+NameError: name 'tuoi' is not defined

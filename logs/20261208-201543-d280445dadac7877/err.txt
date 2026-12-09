@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kflxm4_s\main.py", line 1, in <module>
+    s = list(map*int, input().split())
+             ~~~^~~~
+TypeError: unsupported operand type(s) for *: 'type' and 'type'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-g3ep04lu\main.py", line 1, in <module>
+    s = list(map*int, input().split())
+             ~~~^~~~
+TypeError: unsupported operand type(s) for *: 'type' and 'type'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vo0b3g1t\main.py", line 1, in <module>
+    s = list(map*int, input().split())
+             ~~~^~~~
+TypeError: unsupported operand type(s) for *: 'type' and 'type'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vfzj6ek9\main.py", line 1, in <module>
+    s = list(map*int, input().split())
+             ~~~^~~~
+TypeError: unsupported operand type(s) for *: 'type' and 'type'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-i1il56t6\main.py", line 1, in <module>
+    s = list(map*int, input().split())
+             ~~~^~~~
+TypeError: unsupported operand type(s) for *: 'type' and 'type'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-dy5a81m1\main.py", line 1, in <module>
+    s = list(map*int, input().split())
+             ~~~^~~~
+TypeError: unsupported operand type(s) for *: 'type' and 'type'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1rup2x27\main.py", line 1, in <module>
+    s = list(map*int, input().split())
+             ~~~^~~~
+TypeError: unsupported operand type(s) for *: 'type' and 'type'

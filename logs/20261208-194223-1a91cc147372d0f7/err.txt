@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-rjtzirm1\main.py", line 4, in <module>
+    if s[i] < s[i+1]:
+       ~^^^
+TypeError: list indices must be integers or slices, not str
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qmp2mjt4\main.py", line 4, in <module>
+    if s[i] < s[i+1]:
+       ~^^^
+TypeError: list indices must be integers or slices, not str
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-m5d741e_\main.py", line 4, in <module>
+    if s[i] < s[i+1]:
+       ~^^^
+TypeError: list indices must be integers or slices, not str
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7_irlsk0\main.py", line 4, in <module>
+    if s[i] < s[i+1]:
+       ~^^^
+TypeError: list indices must be integers or slices, not str
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-peofqrrx\main.py", line 4, in <module>
+    if s[i] < s[i+1]:
+       ~^^^
+TypeError: list indices must be integers or slices, not str
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-t938gbij\main.py", line 4, in <module>
+    if s[i] < s[i+1]:
+       ~^^^
+TypeError: list indices must be integers or slices, not str
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kg3jtfde\main.py", line 4, in <module>
+    if s[i] < s[i+1]:
+       ~^^^
+TypeError: list indices must be integers or slices, not str

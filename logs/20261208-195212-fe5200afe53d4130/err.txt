@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bckb20lz\main.py", line 6, in <module>
+    if s[i] < s[i+1] and len(ds) < len(s):
+              ~^^^^^
+IndexError: list index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cmyzmezl\main.py", line 6, in <module>
+    if s[i] < s[i+1] and len(ds) < len(s):
+              ~^^^^^
+IndexError: list index out of range
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ta8ee6j1\main.py", line 6, in <module>
+    if s[i] < s[i+1] and len(ds) < len(s):
+       ~^^^
+IndexError: list index out of range
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-g36i7op_\main.py", line 6, in <module>
+    if s[i] < s[i+1] and len(ds) < len(s):
+       ~^^^
+IndexError: list index out of range

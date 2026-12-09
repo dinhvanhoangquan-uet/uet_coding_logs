@@ -22,3 +22,27 @@ Traceback (most recent call last):
     b = list(map(int, input().split()))
                       ~~~~~^^
 EOFError: EOF when reading a line
+=== #25 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qm3pa6xb\main.py", line 2, in <module>
+    b = list(map(int, input().split()))
+                      ~~~~~^^
+EOFError: EOF when reading a line
+=== #30 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-064ob4s3\main.py", line 2, in <module>
+    b = list(map(int, input().split()))
+                      ~~~~~^^
+EOFError: EOF when reading a line
+=== #35 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-uqplhf31\main.py", line 2, in <module>
+    b = list(map(int, input().split()))
+                      ~~~~~^^
+EOFError: EOF when reading a line
+=== #40 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1sc489no\main.py", line 2, in <module>
+    b = list(map(int, input().split()))
+                      ~~~~~^^
+EOFError: EOF when reading a line

@@ -1,0 +1,8 @@
+=== #1 ===
+{'Nguyen Van A': 1, 9: 9}
+=== #2 ===
+{'Donald Trump': 1, 74: 74}
+=== #3 ===
+{'Nguyen Dinh Bac': 1, 22: 22}
+=== #4 ===
+Calculated age is negative (-2)!

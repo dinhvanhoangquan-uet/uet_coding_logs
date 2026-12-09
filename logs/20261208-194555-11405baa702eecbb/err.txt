@@ -1,0 +1,12 @@
+=== #1 ===
+Process killed due to timeout
+=== #5 ===
+Process killed due to timeout
+=== #6 ===
+Process killed due to timeout
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ee7u3dae\main.py", line 6, in <module>
+    while s[i] < s[i+1] and len(ds) < len(s):
+          ~^^^
+IndexError: list index out of range

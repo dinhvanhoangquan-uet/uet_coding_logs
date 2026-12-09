@@ -1,0 +1,13 @@
+name = str(input())
+sinh_nhat = input()
+current_year = int(input())
+d = {}
+nam_sinh = int(sinh_nhat[6:])
+age = current_year - nam_sinh
+d[name] = d.get(name, 0) + 1
+d[age] = d.get(age, 0) + 1
+if age > 0:
+  d[age] = age
+  print(d)
+else:
+  print(f"Calculated age is negative ({tuoi})!")

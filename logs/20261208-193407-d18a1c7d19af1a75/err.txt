@@ -1,0 +1,48 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hi0fzqgy\main.py", line 4, in <module>
+    if s[i] < s[i+1]:
+              ~^^^^^
+IndexError: list index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0ylkcy0a\main.py", line 4, in <module>
+    if s[i] < s[i+1]:
+              ~^^^^^
+IndexError: list index out of range
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5k6__74i\main.py", line 4, in <module>
+    if s[i] < s[i+1]:
+       ~^^^
+IndexError: list index out of range
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-v13c7ze9\main.py", line 4, in <module>
+    if s[i] < s[i+1]:
+       ~^^^
+IndexError: list index out of range
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-m3n3aw_2\main.py", line 4, in <module>
+    if s[i] < s[i+1]:
+              ~^^^^^
+IndexError: list index out of range
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qot1ao68\main.py", line 4, in <module>
+    if s[i] < s[i+1]:
+              ~^^^^^
+IndexError: list index out of range
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-q390n3ns\main.py", line 4, in <module>
+    if s[i] < s[i+1]:
+       ~^^^
+IndexError: list index out of range
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-11whccdg\main.py", line 4, in <module>
+    if s[i] < s[i+1]:
+       ~^^^
+IndexError: list index out of range

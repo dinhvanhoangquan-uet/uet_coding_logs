@@ -1,0 +1,6 @@
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ame0mekk\main.py", line 13, in <module>
+    print(f"Calculated age is negative ({tuoi})!")
+                                         ^^^^
+NameError: name 'tuoi' is not defined
