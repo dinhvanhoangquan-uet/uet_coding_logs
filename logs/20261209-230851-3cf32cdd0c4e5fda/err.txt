@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4b5ffvs_\main.py", line 7
+    k = int())input()
+             ^
+SyntaxError: unmatched ')'
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lw6d33y2\main.py", line 7
+    k = int())input()
+             ^
+SyntaxError: unmatched ')'
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-tjm9vz6b\main.py", line 7
+    k = int())input()
+             ^
+SyntaxError: unmatched ')'
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qrti3yad\main.py", line 7
+    k = int())input()
+             ^
+SyntaxError: unmatched ')'
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-q5lyesdw\main.py", line 7
+    k = int())input()
+             ^
+SyntaxError: unmatched ')'

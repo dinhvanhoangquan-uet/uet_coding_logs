@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-iihbwfgj\main.py", line 9, in <module>
+    print(sum_scores_by_course(s))
+          ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-iihbwfgj\main.py", line 4, in sum_scores_by_course
+    result[course] = result.get(course, 0) + int(score)
+                                             ~~~^^^^^^^
+ValueError: invalid literal for int() with base 10: 'I'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-uqrugfz8\main.py", line 9, in <module>
+    print(sum_scores_by_course(s))
+          ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-uqrugfz8\main.py", line 4, in sum_scores_by_course
+    result[course] = result.get(course, 0) + int(score)
+                                             ~~~^^^^^^^
+ValueError: invalid literal for int() with base 10: 'S'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-z7vpfad4\main.py", line 9, in <module>
+    print(sum_scores_by_course(s))
+          ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-z7vpfad4\main.py", line 3, in sum_scores_by_course
+    for course, score in records:
+        ^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8lyvxfvg\main.py", line 9, in <module>
+    print(sum_scores_by_course(s))
+          ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8lyvxfvg\main.py", line 3, in sum_scores_by_course
+    for course, score in records:
+        ^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)

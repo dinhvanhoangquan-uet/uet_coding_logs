@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nqchel6x\main.py", line 12
+    a = sum_scores_by_course(record))
+                                    ^
+SyntaxError: unmatched ')'
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7v6mz4c_\main.py", line 12
+    a = sum_scores_by_course(record))
+                                    ^
+SyntaxError: unmatched ')'
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xxb_mn3f\main.py", line 12
+    a = sum_scores_by_course(record))
+                                    ^
+SyntaxError: unmatched ')'
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ciazzy5b\main.py", line 12
+    a = sum_scores_by_course(record))
+                                    ^
+SyntaxError: unmatched ')'
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-x2k4luk7\main.py", line 12
+    a = sum_scores_by_course(record))
+                                    ^
+SyntaxError: unmatched ')'

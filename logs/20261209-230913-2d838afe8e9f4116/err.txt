@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-t_0gvp22\main.py", line 8, in <module>
+    for a, b in s.items():
+                ^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4d6ie41p\main.py", line 8, in <module>
+    for a, b in s.items():
+                ^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-06_axer5\main.py", line 8, in <module>
+    for a, b in s.items():
+                ^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3gb4eobq\main.py", line 8, in <module>
+    for a, b in s.items():
+                ^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-irqrvbkk\main.py", line 8, in <module>
+    for a, b in s.items():
+                ^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xkdpcvix\main.py", line 8, in <module>
+    for a, b in s.items():
+                ^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lmuof_br\main.py", line 8, in <module>
+    for a, b in s.items():
+                ^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mkxf7vx1\main.py", line 8, in <module>
+    for a, b in s.items():
+                ^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mnqnm0ik\main.py", line 8, in <module>
+    for a, b in s.items():
+                ^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7y6c60ut\main.py", line 8, in <module>
+    for a, b in s.items():
+                ^^^^^^^
+AttributeError: 'list' object has no attribute 'items'

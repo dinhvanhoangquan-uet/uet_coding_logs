@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-z1hhie5s\main.py", line 9, in <module>
+    print(sum_scores_by_course(s))
+          ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-z1hhie5s\main.py", line 4, in sum_scores_by_course
+    result[course] = result.get(course, 0) + int(score)
+                                             ~~~^^^^^^^
+ValueError: invalid literal for int() with base 10: 'I'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_sgag0i3\main.py", line 9, in <module>
+    print(sum_scores_by_course(s))
+                               ^
+NameError: name 's' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-fnil3_wp\main.py", line 9, in <module>
+    print(sum_scores_by_course(s))
+          ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-fnil3_wp\main.py", line 4, in sum_scores_by_course
+    result[course] = result.get(course, 0) + int(score)
+                                             ~~~^^^^^^^
+ValueError: invalid literal for int() with base 10: 'S'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wmug0pbz\main.py", line 9, in <module>
+    print(sum_scores_by_course(s))
+          ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wmug0pbz\main.py", line 3, in sum_scores_by_course
+    for course, score in records:
+        ^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3s1bj6om\main.py", line 9, in <module>
+    print(sum_scores_by_course(s))
+          ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3s1bj6om\main.py", line 3, in sum_scores_by_course
+    for course, score in records:
+        ^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)

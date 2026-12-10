@@ -1,0 +1,32 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-94edyj0a\main.py", line 11, in <module>
+    s = sum_scores_by_course(records)
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-94edyj0a\main.py", line 4, in sum_scores_by_course
+    result[a] = result.get(a, 0) + b
+                ~~~~~~~~~~~~~~~~~^~~
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4e9q8x_k\main.py", line 11, in <module>
+    s = sum_scores_by_course(records)
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4e9q8x_k\main.py", line 4, in sum_scores_by_course
+    result[a] = result.get(a, 0) + b
+                ~~~~~~~~~~~~~~~~~^~~
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ra8tk54d\main.py", line 11, in <module>
+    s = sum_scores_by_course(records)
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ra8tk54d\main.py", line 4, in sum_scores_by_course
+    result[a] = result.get(a, 0) + b
+                ~~~~~~~~~~~~~~~~~^~~
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0e_5omkj\main.py", line 11, in <module>
+    s = sum_scores_by_course(records)
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0e_5omkj\main.py", line 4, in sum_scores_by_course
+    result[a] = result.get(a, 0) + b
+                ~~~~~~~~~~~~~~~~~^~~
+TypeError: unsupported operand type(s) for +: 'int' and 'str'

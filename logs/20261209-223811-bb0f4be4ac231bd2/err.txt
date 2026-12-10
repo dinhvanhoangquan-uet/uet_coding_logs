@@ -1,0 +1,6 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2e3__1e9\main.py", line 14, in <module>
+    print(*sum_scores_by_course(record))
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Value after * must be an iterable, not NoneType

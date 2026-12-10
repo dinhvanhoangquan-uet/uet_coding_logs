@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-o4fmim7r\main.py", line 14, in <module>
+    print(sum_scores_by_course(record.item()))
+                               ^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'item'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ofne2087\main.py", line 14, in <module>
+    print(sum_scores_by_course(record.item()))
+                               ^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'item'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-tg4ymwhs\main.py", line 14, in <module>
+    print(sum_scores_by_course(record.item()))
+                               ^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'item'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-092iw26r\main.py", line 14, in <module>
+    print(sum_scores_by_course(record.item()))
+                               ^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'item'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_t_6rmxg\main.py", line 14, in <module>
+    print(sum_scores_by_course(record.item()))
+                               ^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'item'

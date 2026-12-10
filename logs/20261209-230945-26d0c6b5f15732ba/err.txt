@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5qnmx5rn\main.py", line 6, in <module>
+    s.append((key, value))
+    ^^^^^^^^
+AttributeError: 'dict' object has no attribute 'append'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-t4a6xl_v\main.py", line 6, in <module>
+    s.append((key, value))
+    ^^^^^^^^
+AttributeError: 'dict' object has no attribute 'append'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lqc2g0i5\main.py", line 6, in <module>
+    s.append((key, value))
+    ^^^^^^^^
+AttributeError: 'dict' object has no attribute 'append'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wxo80vjw\main.py", line 6, in <module>
+    s.append((key, value))
+    ^^^^^^^^
+AttributeError: 'dict' object has no attribute 'append'
